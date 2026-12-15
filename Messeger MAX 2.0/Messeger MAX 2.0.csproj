@@ -55,6 +55,10 @@
       <Generator>MSBuild:Compile</Generator>
       <SubType>Designer</SubType>
     </ApplicationDefinition>
+    <Compile Include="Server\Networking\ChatServer.cs" />
+    <Compile Include="Server\Networking\Participant.cs" />
+    <Compile Include="Server\Storage\FileHistory.cs" />
+    <Compile Include="Server\Storage\IHistory.cs" />
     <Compile Include="Shared\Connection.cs" />
     <Compile Include="Shared\Protocol.cs" />
     <Page Include="Client\MainWindow.xaml">
@@ -96,9 +100,6 @@
   <ItemGroup>
     <None Include="App.config" />
   </ItemGroup>
-  <ItemGroup>
-    <Folder Include="Server\Networking\" />
-    <Folder Include="Server\Storage\" />
-  </ItemGroup>
+  <ItemGroup />
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
